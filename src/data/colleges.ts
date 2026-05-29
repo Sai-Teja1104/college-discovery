@@ -111,7 +111,7 @@ export const colleges: College[] = [
     fees: { min: 450000, max: 600000, currency: 'INR' },
     rating: 4.5,
     totalRatings: 1876,
-    image: '/images/BITS_Pilani.png',
+    image: '/images/Bits_Pilani.png',
     logo: 'https://ui-avatars.com/api/?name=BITS&background=006994&color=fff&size=128&bold=true',
     description: 'BITS Pilani is India\'s premier private engineering institution, renowned for its unique dual degree programs and Practice School internship model. It has exceptional alumni in Silicon Valley and Indian tech startups.',
     ranking: { nirf: 25 },
