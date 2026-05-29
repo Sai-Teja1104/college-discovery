@@ -312,5 +312,8 @@ export const reviews: Review[] = [
   },
 ]
 
-export const states = [...new Set(colleges.map(c => c.state))].sort()
-export const collegeTypes = [...new Set(colleges.map(c => c.type))].sort()
+export const states = Array.from(new Set(colleges.map(c => c.state))).sort()
+
+export const collegeTypes = Array.from(
+  new Set(colleges.map(c => c.type))
+).sort()
