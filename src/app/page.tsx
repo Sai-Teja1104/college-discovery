@@ -29,7 +29,7 @@ export default function Home() {
           <div className="max-w-3xl">
             <div className="inline-flex items-center gap-2 bg-accent/15 border border-accent/25 text-accent-light px-4 py-1.5 rounded-full text-sm font-medium mb-6">
               <Star className="w-3.5 h-3.5 fill-current" />
-              India's Most Trusted College Platform
+              India&apos;s Most Trusted College Platform
             </div>
 
             <h1 className="font-display text-5xl lg:text-7xl font-bold leading-tight mb-6 text-balance">
@@ -103,7 +103,7 @@ export default function Home() {
         <div className="flex items-end justify-between mb-10">
           <div>
             <p className="text-accent font-semibold text-sm uppercase tracking-widest mb-2">Top Ranked</p>
-            <h2 className="font-display text-4xl font-bold text-ink">India's Best Colleges</h2>
+            <h2 className="font-display text-4xl font-bold text-ink">India&apos;s Best Colleges</h2>
           </div>
           <Link href="/colleges" className="hidden sm:flex items-center gap-1.5 text-ink/60 hover:text-accent font-medium transition-colors">
             View all <ChevronRight className="w-4 h-4" />
@@ -169,7 +169,7 @@ export default function Home() {
           <div className="text-center mb-14">
             <h2 className="font-display text-4xl font-bold mb-4">Everything You Need to Decide</h2>
             <p className="text-cream/50 text-lg max-w-xl mx-auto">
-              We've built the tools to make your college search smarter, not harder.
+              We&apos;ve built the tools to make your college search smarter, not harder.
             </p>
           </div>
 
